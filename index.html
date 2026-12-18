@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کافه سیب | کافه محلی در ونک تهران</title>
+  <meta name="description" content="کافه سیب — قهوه تخصصی، فضای آرام و منوی فصلی در قلب ونک تهران.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#F4F4F2;--surface:#FFFFFF;--text:#0A0A0A;--muted:#6B6B6B;--border:#E2E2E0;--accent:#0A0A0A}
+    [data-theme="dark"]{--bg:#0A0A0A;--surface:#111;--text:#F4F4F2;--muted:#AAA;--border:#222;--accent:#FFF}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
+    .container{max-width:1100px;margin:0 auto;padding:0 24px}
+    header{border-bottom:1px solid var(--border);padding:18px 0;position:sticky;top:0;background:var(--bg);z-index:10}
+    nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:700}.theme-toggle{background:none;border:1px solid var(--border);padding:6px 14px;border-radius:4px;cursor:pointer;color:var(--text);font-family:inherit}
+    .hero{padding:100px 0;text-align:center}.hero h1{font-size:clamp(2.5rem,5vw,3.8rem);margin-bottom:16px}.hero p{color:var(--muted);max-width:680px;margin:0 auto 32px}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:14px 28px;text-decoration:none;border-radius:4px;font-weight:500;margin:6px}
+    section{padding:80px 0;border-top:1px solid var(--border)}h2{text-align:center;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.card{background:var(--surface);border:1px solid var(--border);padding:28px;border-radius:6px}
+    footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header><div class="container"><nav><div class="logo">کافه سیب</div><button class="theme-toggle" onclick="toggleTheme()">تیره / روشن</button></nav></div></header>
+  <section class="hero"><div class="container"><h1>قهوه‌ای که<br>ونک را آرام می‌کند</h1><p>قهوه تخصصی، دسر خانگی و فضای آرام برای کار یا گفتگو. در قلب ونک تهران.</p><a href="#menu" class="btn">منو</a><a href="#visit" class="btn" style="background:transparent;color:var(--accent);border:1px solid var(--accent)">مسیریابی</a></div></section>
+  <section id="menu"><div class="container"><h2>منوی فصلی</h2><div class="grid"><div class="card"><h3>اسپرسو تک‌اریژن</h3><p>دانه تازه هر روز.</p></div><div class="card"><h3>لاته بادام</h3><p>شیر بادام خانگی.</p></div><div class="card"><h3>کیک فصلی</h3><p>مواد تازه محلی.</p></div></div></div></section>
+  <section id="visit" style="text-align:center"><div class="container"><h2>سر بزنید</h2><p>ونک، خیابان ولیعصر، پلاک 42<br>ساعت کاری: 8 صبح تا 11 شب</p><br><a href="tel:+982112345678" class="btn">تماس بگیرید</a></div></section>
+  <footer><div class="container">کافه سیب © 1405 — تهران</div></footer>
+  <script>function toggleTheme(){const h=document.documentElement;const c=h.getAttribute('data-theme')||'light';const n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)}const s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s);</script>
+</body>
+</html>
